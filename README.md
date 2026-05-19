@@ -2,6 +2,8 @@
 
 基于 Node.js + React 的端到端加密匿名聊天室。
 
+![演示](docs/demo.gif)
+
 ## 特性
 
 - **端到端加密**: 使用 ECDH + AES-GCM，服务端无法解密内容
